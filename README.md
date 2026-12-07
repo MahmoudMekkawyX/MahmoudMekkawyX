@@ -16,6 +16,8 @@ I spend my working days supporting Windows, Active Directory and Office 365 user
 
 **[Company.PL](https://github.com/MahmoudMekkawyX/Company.PL)** — a company management system for departments and employees, built in ASP.NET Core MVC on an N-Tier architecture with EF Core, SQL Server and Identity login. [Live demo](https://companypl-demo-production.up.railway.app/)
 
+**[E-Commerce REST API](https://github.com/MahmoudMekkawyX/Ecommerce.Solution)** — an e-commerce REST API on ASP.NET Core Web API with Onion Architecture, EF Core and SQL Server: JWT authentication, and product catalog, basket and checkout flows.
+
 **[KidsCode platform](https://github.com/MahmoudMekkawyX/KidsCode-Graduation-Project)** — my graduation project: a learning platform for children with student and teacher accounts, course enrollment and an admin dashboard, built with PHP and MySQL. [Demo](https://mahmoudmekkawyx.github.io/KidsCode-Graduation-Project/demo/)
 
 ## Currently
