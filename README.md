@@ -12,7 +12,7 @@ I spend my working days supporting Windows, Active Directory and Office 365 user
 
 ## Projects
 
-**[IT Help Desk App](https://github.com/MahmoudMekkawyX/it-help-desk-demo)** — a ticket tracker I built for my own support work: priorities, status filters, CSV export, and a searchable problem / cause / fix knowledge base. It runs in the browser with no backend. [Live demo](https://mahmoudmekkawyx.github.io/it-help-desk-demo/)
+**[IT Help Desk App](https://github.com/MahmoudMekkawyX/it-help-desk-demo)** — a ticket tracker I built for my own support work: priorities, status filters, CSV export, a searchable problem / cause / fix knowledge base, and an asset receiving and return log, with admin and agent accounts. [Live demo](https://it-help-desk-app-production.up.railway.app/)
 
 **[Company.PL](https://github.com/MahmoudMekkawyX/Company.PL)** — a company management system for departments and employees, built in ASP.NET Core MVC on an N-Tier architecture with EF Core, SQL Server and Identity login. [Live demo](https://companypl-demo-production.up.railway.app/)
 
